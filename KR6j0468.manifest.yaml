@@ -1,0 +1,48 @@
+canonical_identifier: bkk:krp/KR6j0468/v1
+canonical_location: https://kanripo.org/bkk/KR6j0468/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 阿吒薄𤘽付囑呪
+  identifiers:
+    alt_id:
+    - T21n1240
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T21/T21n1240.xml
+    old_id: T21n1240
+  edition:
+    short: bkk
+editions:
+- short: 甲
+  label: 甲
+  source_xml_id: wit1
+- short: 乙
+  label: 乙
+  source_xml_id: wit2
+- short: 原
+  label: 原
+  source_xml_id: wit3
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0468_000.yaml, hash: 'sha256:79118fa0bdf97d1df252a13344d42df578518736adfbdcb1b50567e6321ea7af'}
+  - {seq: 1, filename: KR6j0468_001.yaml, hash: 'sha256:6989542a25976a84cdc71c3db13717c577a8277267971d8709c117a36110cca4'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6j0468_001.markers.yaml, hash: 'sha256:850e36104219815773f7a74490c9b4d4e007f219cfe4ac64ae42e095f4080200'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0468_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 400
+  label: 阿吒薄𤘽付囑呪
+  type: juan
+  level: 1
+hash: sha256:7e2da16893282feda968618f741569c751fd7444383901c9c5c12b53a8316c02
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
