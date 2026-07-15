@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0468/v1
 canonical_location: https://kanripo.org/bkk/KR6j0468/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 阿吒薄𤘽付囑呪
   identifiers:
@@ -28,10 +28,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0468_000.yaml, hash: 'sha256:79118fa0bdf97d1df252a13344d42df578518736adfbdcb1b50567e6321ea7af'}
-  - {seq: 1, filename: KR6j0468_001.yaml, hash: 'sha256:e228d3b1ae8352caefbf0ed88aa96f7763988eb93c05a71a94bc83412fa7f471'}
+  - {seq: 1, filename: KR6j0468_001.yaml, hash: 'sha256:dc68311229f704fdcadd2a286396452ae4ca200b6bedc3c77fe89126842b04a6'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6j0468_000.markers.yaml, hash: 'sha256:f954f14ca827c391d0462e15f108c20cd7f981a73fb0c184ac89c7679a5481d0'}
-  - {seq: 1, role: markers, filename: assets/KR6j0468_001.markers.yaml, hash: 'sha256:aacdd188bf5a0530350dfb806b550bfc22cdae04cca7d8352afa2699bb1d30c8'}
+  - {seq: 1, role: markers, filename: assets/KR6j0468_001.markers.yaml, hash: 'sha256:31cabca3eaa7fb8eb5625657039f0d2fa526d05bdd19110936df7afc446c737c'}
 table_of_contents:
 - ref:
     seq: 1
@@ -43,4 +43,7 @@ table_of_contents:
   label: 阿吒薄𤘽付囑呪
   type: juan
   level: 1
-hash: sha256:d6ad1760741e5bb50754f6174cb67c194ffb8fcebca32206aa92903997f969e4
+hash: sha256:0aa5f6c784082220784566c2bb18bdd67af80adb58f6dcc23b8bda92cd97fda3
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
